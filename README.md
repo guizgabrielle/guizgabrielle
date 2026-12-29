@@ -73,7 +73,7 @@ Sou desenvolvedor frontend e gosto de transformar interfaces em experiências cl
 <br>
 
 <div align="center">
-  <a href="https://github.com/guizgabrielle">
+  <a href="https://github.com/guizgabrielle?tab=repositories">
     <img src="https://img.shields.io/badge/Ver%20todos%20os%20projetos-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos os projetos" />
   </a>
 </div>
