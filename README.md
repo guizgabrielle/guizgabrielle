@@ -1,4 +1,4 @@
-# @guizgabrielle | Frontend Developer
+# Guilherme Zardo Gabrielle | Frontend Developer
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,100:2563EB&text=Frontend%20Developer&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Frontend%20%7C%20React&descAlignY=58&descSize=18" alt="Desenvolvedor Frontend React" />
